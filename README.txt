@@ -1,0 +1,1 @@
+7. Maven automatically recognizes src/main/java as the source folder.
